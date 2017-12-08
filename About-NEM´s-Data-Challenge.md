@@ -5,4 +5,4 @@ Welcome to the NEM-Data-Challenge wiki!
 
 [figure1](https://github.com/serdival/NEM-Data-Challenge/figs/DataChallenge.JPG)
 
-[[https://github.com/serdival/NEM-Data-Challenge/master/figs/DataChallenge.JPG|alt=figure]]
+[[https://github.com/serdival/NEM-Data-Challenge/figs/DataChallenge.JPG|alt=figure]]
